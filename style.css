@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+    font-family:'Sageo UI',sans-serif;
+    background:#0f1117;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.conatiner {
+    width: 100%;
+    max-width: 380px;
+    padding:1rem;
+}
+
+.brand {
+    text-align: center;
+    margin-bottom: 2rem;
+
+}
+
+.brand h1{
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+
+.brand p{
+    color:#8b8fa8;
+    font-size:14px;
+}
+
+.card{
+    background: #1a1d27;
+    border:1px solid #2e3148;
+    border-radius: 14px;
+    padding: 1.75em;
+}
+
+.form-group{
+    margin-bottom: 1rem;
+}
+
+label{
+    display: block;
+    font-size: 13px;
+    font-weight:500 ;
+
+    color:#c5c8d6;
+    margin-bottom: 6px;
+}
+
+input{
+     width:100%;
+     padding:10px 12px;
+      background: #0f1117;
+      border:1px solid #2e3148;
+      border-radius: 8px;
+      color: #e2e4ed;
+      font: size 14px;
+      font-family: inherit;
+      outline: none;
+}
+
+input::placeholder{
+    color:#4a4d61;
+
+}
+
+input:focus{
+    border-color:#6c63ff;
+}
+
+.btn {
+    width: 100%;
+    padding:11px;
+    background: #6c63ff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+
+
+}
+
+.btn-hover{
+     background: #5a52e0;
+}
+
+.alert{
+    display: none;
+    padding:10px 14px;
+    border-radius: 8px;
+    font-size:13px;
+    margin-bottom:1rem;
+
+
+}
+.alert.error{
+   background: #2d1a1a;
+   border: 1px solid #a32d2d;
+   color:#f09595;
+   
+}
+
+.alert.success{
+    background: #1a2d1a;
+    border: 1px solid #3b6d11;
+    color:#97c459;
+
+}
