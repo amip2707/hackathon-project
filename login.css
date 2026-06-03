@@ -13,7 +13,7 @@ body{
     align-items: center;
     justify-content: center;
 }
-.conatiner {
+.container {
     width: 100%;
     max-width: 380px;
     padding:1rem;
@@ -65,7 +65,7 @@ input{
       border:1px solid #2e3148;
       border-radius: 8px;
       color: #e2e4ed;
-      font: size 14px;
+      font-size: 14px;
       font-family: inherit;
       outline: none;
 }
@@ -94,7 +94,7 @@ input:focus{
 
 }
 
-.btn-hover{
+.btn:hover{
      background: #5a52e0;
 }
 
